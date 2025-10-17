@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_card">#121A64</color>
+    <color name="genero">#1F8024</color>
+    <color name="boton">#225368</color>
+
+</resources>
